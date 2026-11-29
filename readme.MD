@@ -135,6 +135,10 @@ Below are the major sources of open geospatial data download sites. If you know 
   Variety of datasets from the United Nations Environment Programme, including global wetlands, global distribution of coral reefs, mangrove distributions, and more.  
   **Data:** dryland, biogeographic, mountains, forest, wetland
 
+- **[US tax-exempt organizations with coordinates](https://huggingface.co/datasets/gridpin/us-nonprofits-geocoded)**  
+  The IRS Exempt Organizations Business Master File (2026-11-10 extract): 1.6 million US nonprofits with a point for each street address, geocoded offline, and the precision of each point.  
+  **Data:** Parquet
+
 - **[USGS Earth Explorer](https://earthexplorer.usgs.gov/)**  
   For satellite and aerial imagery, the USGS Earth Explorer is one of the largest free sources of data.  
   **Data:** Landsat (.tiff), Sentinel (.tiff), DEM (.tiff), point cloud (.tiff), aerial imagery
