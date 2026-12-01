@@ -6,6 +6,14 @@ Below are the major sources of open geospatial data download sites. If you know 
   The Copernicus Data Space Ecosystem provides access to Earth observation data from the Copernicus Sentinel satellites. Available products: Sentinel-1, Sentinel-2, Sentinel-3, Sentinel-5P.  
   **Data:** Sentinel (.tiff)
 
+- **[Australian charities with coordinates](https://huggingface.co/datasets/gridpin/au-charities-geocoded)**  
+  The ACNC Charity Register (file of 2026-11-22): 52,498 Australian charities with a point for each street address, geocoded offline, and the precision of each point.  
+  **Data:** Parquet
+
+- **[Canadian registered charities with coordinates](https://huggingface.co/datasets/gridpin/ca-charities-geocoded)**  
+  The CRA List of Charities (2024 file): 65,923 Canadian charities with a point for each street address, geocoded offline, and the precision of each point.  
+  **Data:** Parquet
+
 - **[CKAN](https://demo.ckan.org/dataset)**  
   This is a demo site for CKAN, the leading Open Data portal software. Data hosted on this site might be deleted at any time!  
   **Data:** .geojson, kml, .geotiff, .shp, .csv
@@ -90,6 +98,10 @@ Below are the major sources of open geospatial data download sites. If you know 
 - **[MODIS (Moderate Resolution Imaging Spectroradiometer)](https://modis.gsfc.nasa.gov/)**
   MODIS (or Moderate Resolution Imaging Spectroradiometer) is a key instrument aboard the Terra (originally known as EOS AM-1) and Aqua (originally known as EOS PM-1) satellites.
   **Data:** Environmental data
+
+- **[New Zealand registered charities with coordinates](https://huggingface.co/datasets/gridpin/nz-charities-geocoded)**  
+  The New Zealand Charities Register (2026-11-28): 28,170 registered charities with a point for each street address, geocoded offline, and the precision of each point.  
+  **Data:** Parquet
 
 - **[Open Topography](https://opentopography.org/)**  
   Provides a portal to high spatial resolution topographic data and tools.  
