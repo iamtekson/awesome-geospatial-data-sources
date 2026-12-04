@@ -79,6 +79,10 @@ Below are the major sources of open geospatial data download sites. If you know 
   Unified access to 800+ geospatial data sources (90+ PB) with an agentic notebook for satellite data analysis.
   **Data:** Satellite imagery, vector data, climate data via Google Earth Engine integration
 
+- **[Maaspeil](https://maaspeil.clardale.com/open-data)**  
+  Water level (m NAP) and discharge (m³/s) of 9 measuring points on the river Meuse in the Netherlands, from Eijsden to Lith, with the 30-day minimum and maximum, refreshed every ten minutes. Derived from Rijkswaterstaat Waterwebservices. CC BY 4.0. Per measuring point, no coordinates.  
+  **Data:** .csv, .json
+
 - **[National Geospatial-Intelligence Agency (NGA) GEOnet Names Server (GNS)](https://geonames.nga.mil/geonames/GNSHome/index.html)**
   Use the Geographic Names Search Application to query the GNS database. Users can search, discover, view, and download geographic names from around the world. Search options allow for selections by name, country, administrative divisions, feature/name characteristics, and spatial filtering.
   **Data**: Geographic feature names worldwide
@@ -114,6 +118,10 @@ Below are the major sources of open geospatial data download sites. If you know 
 - **[Park Atlas](https://theparkatlas.com/data/)**  
   U.S. National Park System units with designation, states, 2025 recreation visits, entrance fees and coordinates, built from National Park Service data and rebuilt nightly. CC0.  
   **Data:** .csv
+
+- **[Rivierpeil](https://rivierpeil.clardale.com/open-data)**  
+  Water level of 36 gauging stations on the river Rhine from Konstanz to Lobith, with river kilometre, 24-hour trend, 30-day minimum and maximum and long-term low/mean/high values, refreshed every 15 minutes. Derived from Pegelonline (WSV). CC BY 4.0. Per station, no coordinates.  
+  **Data:** .csv, .json
 
 - **[SASPlanet](https://gisenglish.geojamal.com/2018/06/download-sas-planet-nightly-all.html)**  
   SASPlanet is a program designed for viewing and downloading high-resolution satellite imagery and conventional maps submitted by such services as Google Maps, DigitalGlobe, Kosmosnimki, Yandex.Maps, Yahoo! Maps, VirtualEarth, Gurtam, OpenStreetMap, eAtlas, Genshtab maps, iPhone maps, Navitel maps, Bing Maps (Bird's Eye), etc.  
