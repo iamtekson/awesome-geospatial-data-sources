@@ -95,6 +95,10 @@ Below are the major sources of open geospatial data download sites. If you know 
   MODIS (or Moderate Resolution Imaging Spectroradiometer) is a key instrument aboard the Terra (originally known as EOS AM-1) and Aqua (originally known as EOS PM-1) satellites.
   **Data:** Environmental data
 
+- **[Open Blank World Maps](https://github.com/world-geography/open-blank-world-maps)**  
+  18 watermark-free blank political maps and zero-overlap numbered teacher answer keys covering all 195 sovereign countries (world + 5 continents) and 12 national Admin-1 divisions (US, Canada, Mexico, Brazil, UK, Germany, France, Italy, Spain, China, Japan, India), derived from Natural Earth. CC BY 4.0, no registration required.  
+  **Data:** SVG, vector PDF (US Letter & A4), PNG, CSV catalog, JSON manifest
+
 - **[Open Topography](https://opentopography.org/)**  
   Provides a portal to high spatial resolution topographic data and tools.  
   **Data:** point cloud, DEM (.tif), USGS 3DEP
