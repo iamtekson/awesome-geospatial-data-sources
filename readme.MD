@@ -95,6 +95,10 @@ Below are the major sources of open geospatial data download sites. If you know 
   MODIS (or Moderate Resolution Imaging Spectroradiometer) is a key instrument aboard the Terra (originally known as EOS AM-1) and Aqua (originally known as EOS PM-1) satellites.
   **Data:** Environmental data
 
+- **[Play Size Comparison — Equal-Area Country Projections](https://playsizecomparison.com/country-size-comparison-game)** ([GitHub](https://github.com/soler-yang/real-world-scale-247))  
+  Interactive equal-area Lambert Azimuthal projection comparator for 84 countries (debunking Mercator size distortion) paired with the open CC0 real-world scale reference dataset.  
+  **Data:** Interactive Lambert equal-area comparison + CC0 JSON dataset
+
 - **[Open Topography](https://opentopography.org/)**  
   Provides a portal to high spatial resolution topographic data and tools.  
   **Data:** point cloud, DEM (.tif), USGS 3DEP
