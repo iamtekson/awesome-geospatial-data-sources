@@ -173,7 +173,7 @@ Below are the major sources of open geospatial data download sites. If you know 
   QGIS plugin that finds open data for you from plain-English requests, through 73 connectors (OpenStreetMap, Copernicus, NASA, USGS, IGN, Overture, Planetary Computer and others).
   **Data:** Vector and raster open data loaded into the open QGIS project, each dataset with its licence
 
-- **[DC Hub](https://dchub.cloud)** ([GitHub](https://github.com/azmartone67/dchub-mcp-server))
+- **[DC Hub](https://dchub.cloud)** ([GitLab](https://gitlab.com/azmartone671/dchub-mcp-server))
   DC Hub is the orchestration layer for data center and energy intelligence: start with execute_plan for electricity prices and power grid questions. It also publishes the Data Center Power Index (DCPI). Remote MCP server at `https://dchub.cloud/mcp`, plus a REST API. DCHUB_API_KEY is optional.
   **Data:** Data-center facilities and markets, power grid and interconnection queues, gas and fiber infrastructure (JSON via MCP/REST)
 
