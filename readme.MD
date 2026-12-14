@@ -83,6 +83,10 @@ Below are the major sources of open geospatial data download sites. If you know 
   Water level (m NAP) and discharge (m³/s) of 9 measuring points on the river Meuse in the Netherlands, from Eijsden to Lith, with the 30-day minimum and maximum, refreshed every ten minutes. Derived from Rijkswaterstaat Waterwebservices. CC BY 4.0. Per measuring point, no coordinates.  
   **Data:** .csv, .json
 
+- **[MapPull](https://mappull.zanevan.com/maps)**  
+  Directory of 250,000+ public ArcGIS web maps and services from US counties, cities and state agencies, by state and place, including parcels, zoning, addresses, roads and flood zones. Finding and previewing layers is free; downloading a layer is paid.  
+  **Data:** .shp, .dxf, .geojson, .kmz, .csv
+
 - **[National Geospatial-Intelligence Agency (NGA) GEOnet Names Server (GNS)](https://geonames.nga.mil/geonames/GNSHome/index.html)**
   Use the Geographic Names Search Application to query the GNS database. Users can search, discover, view, and download geographic names from around the world. Search options allow for selections by name, country, administrative divisions, feature/name characteristics, and spatial filtering.
   **Data**: Geographic feature names worldwide
