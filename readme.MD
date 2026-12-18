@@ -6,6 +6,9 @@ Below are the major sources of open geospatial data download sites. If you know 
   The Copernicus Data Space Ecosystem provides access to Earth observation data from the Copernicus Sentinel satellites. Available products: Sentinel-1, Sentinel-2, Sentinel-3, Sentinel-5P.  
   **Data:** Sentinel (.tiff)
 
+- **[GeoRank City Climate Normals](https://georank.place)**  
+  Monthly climate normals for 478 world cities with coordinates: sunshine hours, mean and daytime-high temperature, rainfall, and outdoor-comfort hours (apparent temperature from temperature, humidity and wind). Sunshine bias-corrected against 219 published station normals. CC BY 4.0, no registration, DOI [10.5281/zenodo.21976372](https://doi.org/10.5281/zenodo.21976372).  
+  **Data:** JSON
 - **[Australian charities with coordinates](https://huggingface.co/datasets/gridpin/au-charities-geocoded)**  
   The ACNC Charity Register (file of 2026-11-22): 52,498 Australian charities with a point for each street address, geocoded offline, and the precision of each point.  
   **Data:** Parquet
