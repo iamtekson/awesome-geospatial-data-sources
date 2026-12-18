@@ -30,6 +30,10 @@ Below are the major sources of open geospatial data download sites. If you know 
   DIVA-GIS is a free computer program for mapping and geographic data analysis. With DIVA-GIS, you can make maps of the world or very small areas using state boundaries, rivers, satellite images, and the locations of sites where an animal species was observed.  
   **Data:** administrative boundaries, roads, railroads, altitude, land cover, population density, elevation data (90m resolution), global climate data
 
+- **[Dubai Metro and Tram open data](https://github.com/taza-ae/dubai-metro)**  
+  Every Dubai Metro and Tram line and station with opening and renaming dates, the planned Blue Line, and monthly trips per station cleaned from RTA files. Made by Taza (taza.ae). CC BY 4.0; RTA-derived figures under the Dubai Open Data Licence.  
+  **Data:** geojson, csv
+
 - **[EOS Data Analytics](https://eos.com/)**
   EOS Data Analytics is a leading expert in satellite data analytics, with a deep focus on agriculture and forestry. Within sustainability vision, they use GIS data to globally drive business profits while preserving the environment.
   **Data:** Satellite data for vegetation, climate, and land cover
