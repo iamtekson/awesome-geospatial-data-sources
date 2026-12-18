@@ -18,6 +18,9 @@ Below are the major sources of open geospatial data download sites. If you know 
   This is a demo site for CKAN, the leading Open Data portal software. Data hosted on this site might be deleted at any time!  
   **Data:** .geojson, kml, .geotiff, .shp, .csv
 
+- **[ADSBiq Daily Aircraft History](https://adsbiq.com/api/other/parquet)**  
+  Worldwide community-sourced ADS-B aircraft positions and state changes, published daily as compressed Parquet with checksums, schema documentation, a sample, and Data Package metadata under ODbL-1.0.  
+  **Data:** Parquet
 - **[Bible Places](https://github.com/christianpure/bible-data/tree/main/bible-places)**  
   The 1,246 places named in the Bible, from Genesis to Revelation, with coordinates, how certain each location is, names in 11 languages, and links to Pleiades and Wikidata. CC BY 4.0.  
   **Data:** .csv, .geojson
