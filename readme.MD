@@ -14,6 +14,10 @@ Below are the major sources of open geospatial data download sites. If you know 
   All 373 National 5A Scenic Areas in China — the top tier of the national tourism rating system — across 31 provinces and regions. Chinese and English names, pinyin, province, city, WGS 84 coordinates, and a per-record field documenting whether each coordinate came from Chinese Wikipedia, OpenStreetMap, Wikidata or manual approximation. CC BY-SA 4.0, no registration required.  
   **Data:** CSV, JSON
 
+- **[CountyMapFinder US Multi-County ZCTA5 Dataset](https://countymapfinder.com/research/multi-county-zip-codes/)**  
+  Open datasets cataloging all 10,195 US ZIP Code Tabulation Areas that cross two or more county boundaries (30.17% of 33,791 ZCTAs) and 137 cross-state ZCTAs, derived from 2020 US Census ZCTA relationship files reconciled to 2024 TIGER/Line county boundaries and Connecticut's 9 Planning Regions. CC BY 4.0, direct download with CORS enabled and no registration required.  
+  **Data:** CSV, JSON, state-level summary tables, cross-state ZCTA table
+
 - **[Crime Brasil](https://crimebrasil.com.br)**  
   Brazilian crime-data platform with geocoded incidents from state police sources. Neighborhood-level (2.99M incidents, 79,024 neighborhoods) in Rio Grande do Sul, municipality-level for Minas Gerais and Rio de Janeiro, federal highway accidents (PRF DATATRAN) for all 27 states.  
   **Data:** GeoJSON, CSV, Parquet, REST API (JSON)
