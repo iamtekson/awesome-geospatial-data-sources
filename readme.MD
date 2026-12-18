@@ -14,6 +14,10 @@ Below are the major sources of open geospatial data download sites. If you know 
   All 373 National 5A Scenic Areas in China — the top tier of the national tourism rating system — across 31 provinces and regions. Chinese and English names, pinyin, province, city, WGS 84 coordinates, and a per-record field documenting whether each coordinate came from Chinese Wikipedia, OpenStreetMap, Wikidata or manual approximation. CC BY-SA 4.0, no registration required.  
   **Data:** CSV, JSON
 
+- **[CountyMapFinder US Multi-County ZCTA5 Dataset](https://countymapfinder.com/research/multi-county-zip-codes/)**  
+  Open datasets cataloging all 10,195 US ZIP Code Tabulation Areas that cross two or more county boundaries (30.17% of 33,791 ZCTAs) and 137 cross-state ZCTAs, derived from 2020 US Census ZCTA relationship files reconciled to 2024 TIGER/Line county boundaries and Connecticut's 9 Planning Regions. CC BY 4.0, direct download with CORS enabled and no registration required.  
+  **Data:** CSV, JSON, state-level summary tables, cross-state ZCTA table
+
 - **[Crime Brasil](https://crimebrasil.com.br)**  
   Brazilian crime-data platform with geocoded incidents from state police sources. Neighborhood-level (2.99M incidents, 79,024 neighborhoods) in Rio Grande do Sul, municipality-level for Minas Gerais and Rio de Janeiro, federal highway accidents (PRF DATATRAN) for all 27 states.  
   **Data:** GeoJSON, CSV, Parquet, REST API (JSON)
@@ -25,6 +29,10 @@ Below are the major sources of open geospatial data download sites. If you know 
 - **[DIVA-GIS](https://www.diva-gis.org/Data)**  
   DIVA-GIS is a free computer program for mapping and geographic data analysis. With DIVA-GIS, you can make maps of the world or very small areas using state boundaries, rivers, satellite images, and the locations of sites where an animal species was observed.  
   **Data:** administrative boundaries, roads, railroads, altitude, land cover, population density, elevation data (90m resolution), global climate data
+
+- **[Dubai Metro and Tram open data](https://github.com/taza-ae/dubai-metro)**  
+  Every Dubai Metro and Tram line and station with opening and renaming dates, the planned Blue Line, and monthly trips per station cleaned from RTA files. Made by Taza (taza.ae). CC BY 4.0; RTA-derived figures under the Dubai Open Data Licence.  
+  **Data:** geojson, csv
 
 - **[EOS Data Analytics](https://eos.com/)**
   EOS Data Analytics is a leading expert in satellite data analytics, with a deep focus on agriculture and forestry. Within sustainability vision, they use GIS data to globally drive business profits while preserving the environment.
@@ -83,6 +91,10 @@ Below are the major sources of open geospatial data download sites. If you know 
   Water level (m NAP) and discharge (m³/s) of 9 measuring points on the river Meuse in the Netherlands, from Eijsden to Lith, with the 30-day minimum and maximum, refreshed every ten minutes. Derived from Rijkswaterstaat Waterwebservices. CC BY 4.0. Per measuring point, no coordinates.  
   **Data:** .csv, .json
 
+- **[MapPull](https://mappull.zanevan.com/maps)**  
+  Directory of 250,000+ public ArcGIS web maps and services from US counties, cities and state agencies, by state and place, including parcels, zoning, addresses, roads and flood zones. Finding and previewing layers is free; downloading a layer is paid.  
+  **Data:** .shp, .dxf, .geojson, .kmz, .csv
+
 - **[National Geospatial-Intelligence Agency (NGA) GEOnet Names Server (GNS)](https://geonames.nga.mil/geonames/GNSHome/index.html)**
   Use the Geographic Names Search Application to query the GNS database. Users can search, discover, view, and download geographic names from around the world. Search options allow for selections by name, country, administrative divisions, feature/name characteristics, and spatial filtering.
   **Data**: Geographic feature names worldwide
@@ -135,6 +147,10 @@ Below are the major sources of open geospatial data download sites. If you know 
   Terra Populus (TerraPop) integrates census data from over 160 countries around the world, spanning up to six decades for household-level and aggregate data for more than 80 countries.  
   **Data:** environmental, land use, land cover, climate
 
+- **[Tokyo Condo Explorer (free sample)](https://github.com/japandigitalworks/tokyo-condo-explorer)**  
+  English dataset and demo of official Tokyo condominium transaction records (MLIT, Japan) by ward, with a free 1,000-record 2025 sample. Past transactions, not asking prices.  
+  **Data:** CSV
+
 - **[TossMap](https://tossmap.com/data/)**  
   Verified US household drop-off data (source URL and last-checked date on every record). Free sample at https://tossmap.com/data/. Agents pay per call via x402 with no account: https://api.tossmap.com/llms.txt  
   **Data:** .csv, .json (free 10-listing sample), REST API, MCP  
@@ -177,7 +193,7 @@ Below are the major sources of open geospatial data download sites. If you know 
   QGIS plugin that finds open data for you from plain-English requests, through 73 connectors (OpenStreetMap, Copernicus, NASA, USGS, IGN, Overture, Planetary Computer and others).
   **Data:** Vector and raster open data loaded into the open QGIS project, each dataset with its licence
 
-- **[DC Hub](https://dchub.cloud)** ([GitHub](https://github.com/azmartone67/dchub-mcp-server))
+- **[DC Hub](https://dchub.cloud)** ([GitLab](https://gitlab.com/azmartone671/dchub-mcp-server))
   DC Hub is the orchestration layer for data center and energy intelligence: start with execute_plan for electricity prices and power grid questions. It also publishes the Data Center Power Index (DCPI). Remote MCP server at `https://dchub.cloud/mcp`, plus a REST API. DCHUB_API_KEY is optional.
   **Data:** Data-center facilities and markets, power grid and interconnection queues, gas and fiber infrastructure (JSON via MCP/REST)
 
