@@ -1,0 +1,17 @@
+# Settings for lychee, the link checker run by .github/workflows/check-links.yml.
+# Reference: https://lychee.cli.rs/usage/config/
+
+no_progress = true
+max_retries = 3
+timeout = 30
+
+# Some data portals reject requests that don't look like a browser.
+user_agent = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+
+# 403 is almost always bot protection rather than a dead page (USGS, IPUMS and
+# others return it to automated clients), and 429 means rate-limited.
+accept = ["200..=299", "403", "429"]
+
+# Add regular expressions here for links that always fail the check but work
+# in a browser, for example sign-in walls.
+exclude = []

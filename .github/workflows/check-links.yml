@@ -1,0 +1,65 @@
+name: Check links
+
+on:
+  pull_request:
+    paths:
+      - README.md
+  schedule:
+    - cron: "0 6 * * 1" # Mondays at 06:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  # On pull requests, check only the links the pull request adds, so a
+  # contributor isn't blocked by an unrelated link that broke elsewhere.
+  added-links:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Collect added lines
+        id: added
+        run: |
+          git diff --unified=0 "origin/${GITHUB_BASE_REF}...HEAD" -- README.md \
+            | grep -E '^\+[^+]' | cut -c2- > added-lines.md || true
+          if [ -s added-lines.md ]; then echo "found=true" >> "$GITHUB_OUTPUT"; fi
+      - name: Check added links
+        if: steps.added.outputs.found == 'true'
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: --config lychee.toml added-lines.md
+          fail: true
+
+  # Weekly, check every link and open or update a "Broken links report" issue.
+  all-links:
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check all links
+        id: lychee
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: --config lychee.toml README.md
+          fail: false
+      - name: Open or update the report issue
+        if: steps.lychee.outputs.exit_code != 0
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          title="Broken links report"
+          number=$(gh issue list --state open --search "in:title \"$title\"" \
+            --json number --jq '.[0].number // empty')
+          if [ -n "$number" ]; then
+            gh issue comment "$number" --body-file lychee/out.md
+          else
+            gh issue create --title "$title" --body-file lychee/out.md
+          fi

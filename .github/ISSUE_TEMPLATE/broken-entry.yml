@@ -1,0 +1,29 @@
+name: Broken or outdated entry
+description: Report a dead link, wrong license, new paywall or other problem with an existing entry.
+title: "Fix: "
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: Entry name
+      description: As it appears in the list.
+    validations:
+      required: true
+  - type: dropdown
+    id: problem
+    attributes:
+      label: What's wrong?
+      options:
+        - The link is dead or has moved
+        - The license is wrong or missing
+        - It's now paid or needs registration
+        - The description or formats are wrong
+        - It doesn't meet the contribution guidelines
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Include the new link or the correct information if you know it.

@@ -1,0 +1,56 @@
+name: Suggest a data source
+description: Suggest a source without opening a pull request. Pull requests get merged faster.
+title: "Add: "
+body:
+  - type: markdown
+    attributes:
+      value: Please check that the source meets the [contribution guidelines](https://github.com/iamtekson/awesome-geospatial-data-sources/blob/master/CONTRIBUTING.md) first.
+  - type: input
+    id: name
+    attributes:
+      label: Name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Link
+      description: The provider's official download or documentation page (HTTPS).
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What data does it provide?
+      description: One or two neutral sentences.
+    validations:
+      required: true
+  - type: input
+    id: coverage
+    attributes:
+      label: Coverage
+      placeholder: Global, a country or a region
+    validations:
+      required: true
+  - type: input
+    id: license
+    attributes:
+      label: License
+      placeholder: CC BY 4.0, ODbL 1.0, Public domain...
+    validations:
+      required: true
+  - type: input
+    id: formats
+    attributes:
+      label: Formats
+      placeholder: GeoTIFF, Shapefile, GeoJSON...
+    validations:
+      required: true
+  - type: checkboxes
+    id: access
+    attributes:
+      label: Access
+      options:
+        - label: Registration or login is needed to download
+        - label: Paid or freemium
+        - label: I'm affiliated with this source
