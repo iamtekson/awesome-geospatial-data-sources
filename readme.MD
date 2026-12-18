@@ -135,6 +135,10 @@ Below are the major sources of open geospatial data download sites. If you know 
   Terra Populus (TerraPop) integrates census data from over 160 countries around the world, spanning up to six decades for household-level and aggregate data for more than 80 countries.  
   **Data:** environmental, land use, land cover, climate
 
+- **[Tokyo Condo Explorer (free sample)](https://github.com/japandigitalworks/tokyo-condo-explorer)**  
+  English dataset and demo of official Tokyo condominium transaction records (MLIT, Japan) by ward, with a free 1,000-record 2025 sample. Past transactions, not asking prices.  
+  **Data:** CSV
+
 - **[UNEP Environmental Data Explorer](http://geodata.grid.unep.ch/)**  
   The Environmental Data Explorer is the authoritative source for datasets used by UNEP and its partners in the Global Environment Outlook (GEO) report and other integrated environment assessments.  
   **Data:** climate, disaster, ecosystem, etc. (mostly global extent)
