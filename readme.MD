@@ -135,6 +135,10 @@ Below are the major sources of open geospatial data download sites. If you know 
   Terra Populus (TerraPop) integrates census data from over 160 countries around the world, spanning up to six decades for household-level and aggregate data for more than 80 countries.  
   **Data:** environmental, land use, land cover, climate
 
+- **[TossMap](https://tossmap.com/data/)**  
+  Verified US household drop-off data (source URL and last-checked date on every record). Free sample at https://tossmap.com/data/. Agents pay per call via x402 with no account: https://api.tossmap.com/llms.txt  
+  **Data:** .csv, .json (free 10-listing sample), REST API, MCP  
+
 - **[UNEP Environmental Data Explorer](http://geodata.grid.unep.ch/)**  
   The Environmental Data Explorer is the authoritative source for datasets used by UNEP and its partners in the Global Environment Outlook (GEO) report and other integrated environment assessments.  
   **Data:** climate, disaster, ecosystem, etc. (mostly global extent)
