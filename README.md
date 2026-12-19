@@ -217,6 +217,9 @@ Each entry lists its geographic coverage, license and download formats. Flags: �
 - **[No Stairs Please](https://nostairsplease.com)** ([MCP](https://nostairsplease.com/mcp)) - Live-music venue directory and remote MCP server covering small stages in all 50 US states, with coordinates, capacity, booking contacts and stage accessibility.\
   **Coverage:** United States · **License:** Unknown · **Formats:** MCP
 
+- **[Zornade API](https://zornade.com/api/)** 💲 - Italian cadastral and territorial data API covering 88 million parcels, with optional blocks for geocoding, OMI valuations, environmental risks, buildings, population, solar potential and land use, plus a remote MCP server.\
+  **Coverage:** Italy · **License:** CC BY 4.0 for cadastral data; varies by dataset · **Formats:** API, MCP
+
 ## Related lists
 
 - [Free GIS Data](https://freegisdata.rtwilson.com/) - Robin Wilson's categorized list of free GIS data sources.
