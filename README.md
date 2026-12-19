@@ -202,6 +202,9 @@ Each entry lists its geographic coverage, license and download formats. Flags: �
 - **[AI Agent by TerraLab](https://terra-lab.ai/ai-agent)** ([GitHub](https://github.com/TerraLabAI/QGIS_AI-Agent)) - QGIS plugin that finds and loads open data from plain-English requests through 73 connectors, including OpenStreetMap, Copernicus, NASA, USGS, IGN, Overture and Planetary Computer.\
   **Coverage:** Global · **License:** Varies by dataset · **Formats:** Various
 
+- **[BaroWatch](https://barowatch.com/docs)** ([GitHub](https://github.com/StoicEnso/barometric-pressure-volatility-dataset)) - Free read-only API and remote MCP server returning coordinates, elevation, 96-hour MSL barometric pressure forecasts, 6-hour drop velocity, and air quality for 1,660+ cities, plus a 15-city CC BY 4.0 CSV dataset.\
+  **Coverage:** Global · **License:** CC BY 4.0 · **Formats:** API, CSV, JSON, MCP
+
 - **[DC Hub](https://dchub.cloud)** ([GitLab](https://gitlab.com/azmartone671/dchub-mcp-server)) - Data on data center facilities and markets, power grids and interconnection queues, and gas and fiber infrastructure, plus the Data Center Power Index (DCPI), through a remote MCP server and REST API.\
   **Coverage:** Unknown · **License:** Unknown · **Formats:** API, MCP
 
