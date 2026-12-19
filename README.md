@@ -202,6 +202,9 @@ Each entry lists its geographic coverage, license and download formats. Flags: �
 - **[AI Agent by TerraLab](https://terra-lab.ai/ai-agent)** ([GitHub](https://github.com/TerraLabAI/QGIS_AI-Agent)) - QGIS plugin that finds and loads open data from plain-English requests through 73 connectors, including OpenStreetMap, Copernicus, NASA, USGS, IGN, Overture and Planetary Computer.\
   **Coverage:** Global · **License:** Varies by dataset · **Formats:** Various
 
+- **[AuroraOval](https://auroraoval.com/docs)** ([GitHub](https://github.com/StoicEnso/solar-cycle-25-aurora-clear-sky-dataset)) - Free read-only API and remote MCP server returning coordinates, NOAA L1 solar wind, OVATION aurora probability, darkness windows, and hourly cloud cover for 529 hubs or any GPS point, plus a CC BY 4.0 Arctic dataset.\
+  **Coverage:** Global · **License:** CC BY 4.0 · **Formats:** API, CSV, JSON, MCP
+
 - **[DC Hub](https://dchub.cloud)** ([GitLab](https://gitlab.com/azmartone671/dchub-mcp-server)) - Data on data center facilities and markets, power grids and interconnection queues, and gas and fiber infrastructure, plus the Data Center Power Index (DCPI), through a remote MCP server and REST API.\
   **Coverage:** Unknown · **License:** Unknown · **Formats:** API, MCP
 
