@@ -183,6 +183,9 @@ Each entry lists its geographic coverage, license and download formats. Flags: �
 - **[Flock Locations](https://flocklocations.com/data)** - Community-sourced locations of Flock Safety automated license plate reader (ALPR) cameras.\
   **Coverage:** United States · **License:** CC BY 4.0 · **Formats:** CSV, GeoJSON
 
+- **[Live Environment Streams](https://github.com/william-ricchiuti/Live-Environment-Streams)** - 6,903 public road-authority live camera streams as GeoJSON, with coordinates, HLS/MJPEG playback notes, and a licence review per source.\
+  **Coverage:** United States, Indonesia, Thailand, Norway, Taiwan, Germany · **License:** CC BY 4.0 · **Formats:** GeoJSON, JSON
+
 ## Points of interest & culture
 
 - **[Bible Places](https://github.com/christianpure/bible-data/tree/main/bible-places)** - The 1,246 places named in the Bible with coordinates, location certainty, names in 11 languages and links to Pleiades and Wikidata.\
