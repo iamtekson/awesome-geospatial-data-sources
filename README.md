@@ -19,6 +19,7 @@ Each entry lists its geographic coverage, license and download formats. Flags: ð
 - [Related lists](#related-lists)
 - [Contributing](#contributing)
 - [License](#license)
+- [Support](#support)
 
 ## General portals & catalogs
 
@@ -250,3 +251,7 @@ Read the [contribution guidelines](CONTRIBUTING.md) before opening a pull reques
 ## License
 
 [CC0 1.0 Universal](LICENSE). To the extent possible under law, the contributors have waived all copyright and related rights to this list.
+
+## Support
+
+If this list saves you time and you'd like to support its upkeep, you can [buy me a coffee](https://buymeacoffee.com/iamtekson). â˜•
