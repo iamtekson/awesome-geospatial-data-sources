@@ -208,6 +208,9 @@ Each entry lists its geographic coverage, license and download formats. Flags: �
 - **[AuroraOval](https://auroraoval.com/docs)** ([GitHub](https://github.com/StoicEnso/solar-cycle-25-aurora-clear-sky-dataset)) - Free read-only API and remote MCP server returning coordinates, NOAA L1 solar wind, OVATION aurora probability, darkness windows, and hourly cloud cover for 529 hubs or any GPS point, plus a CC BY 4.0 Arctic dataset.\
   **Coverage:** Global · **License:** CC BY 4.0 · **Formats:** API, CSV, JSON, MCP
 
+- **[BaroWatch](https://barowatch.com/docs)** ([GitHub](https://github.com/StoicEnso/barometric-pressure-volatility-dataset)) - Free read-only API and remote MCP server returning coordinates, elevation, 96-hour MSL barometric pressure forecasts, 6-hour drop velocity, and air quality for 1,660+ cities, plus a 15-city CC BY 4.0 CSV dataset.\
+  **Coverage:** Global · **License:** CC BY 4.0 · **Formats:** API, CSV, JSON, MCP
+
 - **[DC Hub](https://dchub.cloud)** ([GitLab](https://gitlab.com/azmartone671/dchub-mcp-server)) - Data on data center facilities and markets, power grids and interconnection queues, and gas and fiber infrastructure, plus the Data Center Power Index (DCPI), through a remote MCP server and REST API.\
   **Coverage:** Unknown · **License:** Unknown · **Formats:** API, MCP
 
