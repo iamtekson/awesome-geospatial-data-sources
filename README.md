@@ -197,6 +197,9 @@ Each entry lists its geographic coverage, license and download formats. Flags: �
 - **[China 5A Scenic Areas](https://github.com/tuansuwu/china-5a-scenic-areas)** - All 373 National 5A Scenic Areas with Chinese and English names, pinyin, province, city and WGS 84 coordinates, noting whether each point came from Wikipedia, OpenStreetMap, Wikidata or manual approximation.\
   **Coverage:** China · **License:** CC BY-SA 4.0 · **Formats:** CSV, JSON
 
+- **[Filming Locations of the World](https://moviescenemap.com/data/)** ([Zenodo](https://doi.org/10.5281/zenodo.22000628)) - 40,786 places where films and series were shot and where video games, anime and manga are set, joined to 44,035 productions. Each link between a place and a production names its source: a Wikidata statement, a Wikipedia article or a published record such as a film archive.\
+  **Coverage:** Global · **License:** CC0 1.0 · **Formats:** CSV, GeoJSON, JSON, MCP
+
 - **[Japan Tea-Growing Regions Geo Data](https://github.com/carrabre/japan-tea-regions-geo-data)** - Verified RFC 7946 GeoJSON, CSV, JSON, and 14-row seasonal harvest calendar covering Japan's 19 tea-growing prefectures compiled from MAFF Crop Statistics (Japan PDL 1.0) and prefectural surveys, with printable PNG/PDF atlas.\
   **Coverage:** Japan · **License:** CC BY 4.0 · **Formats:** CSV, GeoJSON, JSON, PDF, PNG
 
