@@ -143,6 +143,9 @@ Each entry lists its geographic coverage, license and download formats. Flags: �
 - **[Rivierpeil](https://rivierpeil.clardale.com/open-data)** - Water level at 36 gauging stations on the Rhine from Konstanz to Lobith, with river kilometer, 24-hour trend and long-term low/mean/high values, refreshed every 15 minutes from Pegelonline; no coordinates.\
   **Coverage:** Germany, Netherlands (Rhine) · **License:** CC BY 4.0 · **Formats:** CSV, JSON
 
+- **[Sunshine File open data](https://sunshinefile.com/data)** - NFIP flood-insurance claims by ZIP and year, parcels per hurricane evacuation and FEMA flood zone, the Pinellas 2021 flood-map change by ZIP, plus area profiles, sales/permits since 2000 and permits by month for Hillsborough and Pinellas County, Florida.\
+  **Coverage:** United States (Hillsborough and Pinellas County, Florida) · **License:** CC BY 4.0 · **Formats:** CSV
+
 - **[WorldClim](https://www.worldclim.org/data/index.html)** - High-resolution global gridded weather and climate data, including temperature, precipitation and bioclimatic variables, for mapping and spatial modeling.\
   **Coverage:** Global · **License:** Unknown · **Formats:** GeoTIFF
 
