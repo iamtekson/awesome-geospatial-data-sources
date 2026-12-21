@@ -194,6 +194,9 @@ Each entry lists its geographic coverage, license and download formats. Flags: �
 - **[China 5A Scenic Areas](https://github.com/tuansuwu/china-5a-scenic-areas)** - All 373 National 5A Scenic Areas with Chinese and English names, pinyin, province, city and WGS 84 coordinates, noting whether each point came from Wikipedia, OpenStreetMap, Wikidata or manual approximation.\
   **Coverage:** China · **License:** CC BY-SA 4.0 · **Formats:** CSV, JSON
 
+- **[Japan Tea-Growing Regions Geo Data](https://github.com/carrabre/japan-tea-regions-geo-data)** - Verified RFC 7946 GeoJSON, CSV, JSON, and 14-row seasonal harvest calendar covering Japan's 19 tea-growing prefectures compiled from MAFF Crop Statistics (Japan PDL 1.0) and prefectural surveys, with printable PNG/PDF atlas.\
+  **Coverage:** Japan · **License:** CC BY 4.0 · **Formats:** CSV, GeoJSON, JSON, PDF, PNG
+
 - **[OpenWaterAtlas Spot–Climate–Species–Routes Dataset](https://openwateratlas.com/en/datasets/)** ([Zenodo](https://doi.org/10.5281/zenodo.20668393)) - 2,928 dive, kite, surf and freedive spots joined to daily climate aggregates, 112,548 nearby marine species observations (OBIS, GBIF) and the OpenFlights airline route graph.\
   **Coverage:** Global · **License:** CC BY 4.0 · **Formats:** CSV, Parquet
 
