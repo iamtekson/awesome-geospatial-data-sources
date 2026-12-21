@@ -18,7 +18,7 @@ from pathlib import Path
 DEFAULT_README = Path(__file__).resolve().parent.parent / "README.md"
 
 # "## " sections that are not groups of entries.
-NON_ENTRY_SECTIONS = {"Contents", "Related lists", "Contributing", "License"}
+NON_ENTRY_SECTIONS = {"Contents", "Related lists", "Contributing", "License", "Support"}
 
 # Names allowed in the "Formats" field. Add a new format here only when a
 # real one comes up, and keep the spelling used below.
