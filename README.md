@@ -143,6 +143,9 @@ Each entry lists its geographic coverage, license and download formats. Flags: �
 - **[Rivierpeil](https://rivierpeil.clardale.com/open-data)** - Water level at 36 gauging stations on the Rhine from Konstanz to Lobith, with river kilometer, 24-hour trend and long-term low/mean/high values, refreshed every 15 minutes from Pegelonline; no coordinates.\
   **Coverage:** Germany, Netherlands (Rhine) · **License:** CC BY 4.0 · **Formats:** CSV, JSON
 
+- **[Sunshine File open data](https://sunshinefile.com/data)** - NFIP flood-insurance claims by ZIP and year, parcels per hurricane evacuation and FEMA flood zone, the Pinellas 2021 flood-map change by ZIP, plus area profiles, sales/permits since 2000 and permits by month for Hillsborough and Pinellas County, Florida.\
+  **Coverage:** United States (Hillsborough and Pinellas County, Florida) · **License:** CC BY 4.0 · **Formats:** CSV
+
 - **[WorldClim](https://www.worldclim.org/data/index.html)** - High-resolution global gridded weather and climate data, including temperature, precipitation and bioclimatic variables, for mapping and spatial modeling.\
   **Coverage:** Global · **License:** Unknown · **Formats:** GeoTIFF
 
@@ -202,6 +205,9 @@ Each entry lists its geographic coverage, license and download formats. Flags: �
 - **[AI Agent by TerraLab](https://terra-lab.ai/ai-agent)** ([GitHub](https://github.com/TerraLabAI/QGIS_AI-Agent)) - QGIS plugin that finds and loads open data from plain-English requests through 73 connectors, including OpenStreetMap, Copernicus, NASA, USGS, IGN, Overture and Planetary Computer.\
   **Coverage:** Global · **License:** Varies by dataset · **Formats:** Various
 
+- **[AuroraOval](https://auroraoval.com/docs)** ([GitHub](https://github.com/StoicEnso/solar-cycle-25-aurora-clear-sky-dataset)) - Free read-only API and remote MCP server returning coordinates, NOAA L1 solar wind, OVATION aurora probability, darkness windows, and hourly cloud cover for 529 hubs or any GPS point, plus a CC BY 4.0 Arctic dataset.\
+  **Coverage:** Global · **License:** CC BY 4.0 · **Formats:** API, CSV, JSON, MCP
+
 - **[BaroWatch](https://barowatch.com/docs)** ([GitHub](https://github.com/StoicEnso/barometric-pressure-volatility-dataset)) - Free read-only API and remote MCP server returning coordinates, elevation, 96-hour MSL barometric pressure forecasts, 6-hour drop velocity, and air quality for 1,660+ cities, plus a 15-city CC BY 4.0 CSV dataset.\
   **Coverage:** Global · **License:** CC BY 4.0 · **Formats:** API, CSV, JSON, MCP
 
@@ -219,6 +225,9 @@ Each entry lists its geographic coverage, license and download formats. Flags: �
 
 - **[No Stairs Please](https://nostairsplease.com)** ([MCP](https://nostairsplease.com/mcp)) - Live-music venue directory and remote MCP server covering small stages in all 50 US states, with coordinates, capacity, booking contacts and stage accessibility.\
   **Coverage:** United States · **License:** Unknown · **Formats:** MCP
+
+- **[Zornade API](https://zornade.com/api/)** 💲 - Italian cadastral and territorial data API covering 88 million parcels, with optional blocks for geocoding, OMI valuations, environmental risks, buildings, population, solar potential and land use, plus a remote MCP server.\
+  **Coverage:** Italy · **License:** CC BY 4.0 for cadastral data; varies by dataset · **Formats:** API, MCP
 
 ## Related lists
 
