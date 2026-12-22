@@ -227,6 +227,9 @@ Each entry lists its geographic coverage, license and download formats. Flags: �
 - **[emem](https://emem.dev)** ([GitHub](https://github.com/Vortx-AI/emem)) - Public MCP and HTTP service returning signed geospatial facts about places, such as elevation, land cover, surface water, vegetation and built-up context, for AI agents.\
   **Coverage:** Unknown · **License:** Unknown · **Formats:** API, MCP
 
+- **[Firecrawl Alexandria (Places & Maps)](https://alexandria.firecrawl.dev/categories/places)** ([OpenStreetMap provider](https://alexandria.firecrawl.dev/providers/openstreetmap-org)) 🔑 💲 - Query OpenStreetMap and local places data providers returning coordinates, addresses, and POI metadata alongside live web Search and Scrape via API, CLI, or Firecrawl Keyless MCP.\
+  **Coverage:** Global · **License:** Varies by dataset · **Formats:** API, JSON, MCP
+
 - **[Lake Level](https://lakelevelnow.com)** - Live levels for 44 US lakes and reservoirs in 12 states from USGS, USACE, CDEC, Reclamation and TWDB gauges, with up to 365 days of history, through an MCP server.\
   **Coverage:** United States · **License:** Unknown · **Formats:** MCP
 
