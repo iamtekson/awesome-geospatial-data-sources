@@ -187,6 +187,9 @@ Each entry lists its geographic coverage, license and download formats. Flags: �
 - **[Flock Locations](https://flocklocations.com/data)** - Community-sourced locations of Flock Safety automated license plate reader (ALPR) cameras.\
   **Coverage:** United States · **License:** CC BY 4.0 · **Formats:** CSV, GeoJSON
 
+- **[Landfill Near Me](https://landfill-near-me.com/data/)** ([GitHub](https://github.com/vladbondarenko97/us-landfill-transfer-station-data)) 💲 - Locations of US landfills, transfer stations, recycling centers and household hazardous waste drop-offs, with the source of each record; the Missouri file is free, the national file is paid.\
+  **Coverage:** United States · **License:** ODbL 1.0 (free files) · **Formats:** CSV, GeoJSON
+
 - **[Live Environment Streams](https://github.com/william-ricchiuti/Live-Environment-Streams)** - 6,903 public road-authority live camera streams as GeoJSON, with coordinates, HLS/MJPEG playback notes, and a licence review per source.\
   **Coverage:** United States, Indonesia, Thailand, Norway, Taiwan, Germany · **License:** CC BY 4.0 · **Formats:** GeoJSON, JSON
 
