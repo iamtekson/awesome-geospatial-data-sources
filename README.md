@@ -210,6 +210,9 @@ Each entry lists its geographic coverage, license and download formats. Flags: �
 - **[Japan Tea-Growing Regions Geo Data](https://github.com/carrabre/japan-tea-regions-geo-data)** - Verified RFC 7946 GeoJSON, CSV, JSON, and 14-row seasonal harvest calendar covering Japan's 19 tea-growing prefectures compiled from MAFF Crop Statistics (Japan PDL 1.0) and prefectural surveys, with printable PNG/PDF atlas.\
   **Coverage:** Japan · **License:** CC BY 4.0 · **Formats:** CSV, GeoJSON, JSON, PDF, PNG
 
+- **[OpenPlaceRules](https://openplacerules.org)** ([GitHub](https://github.com/openplacerules/dataset)) - Published rules for cameras, camera glasses, recording, drones and robots at 906 venues and public spaces in 49 jurisdictions, each with coordinates and a link to the official source it was taken from, available as JSON, CSV, a static JSON API and city packs for the SF Bay Area, London and NYC.\
+  **Coverage:** Global · **License:** ODbL 1.0 · **Formats:** API, CSV, JSON, MCP
+
 - **[OpenWaterAtlas Spot–Climate–Species–Routes Dataset](https://openwateratlas.com/en/datasets/)** ([Zenodo](https://doi.org/10.5281/zenodo.20668393)) - 2,928 dive, kite, surf and freedive spots joined to daily climate aggregates, 112,548 nearby marine species observations (OBIS, GBIF) and the OpenFlights airline route graph.\
   **Coverage:** Global · **License:** CC BY 4.0 · **Formats:** CSV, Parquet
 
