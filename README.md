@@ -190,6 +190,9 @@ Each entry lists its geographic coverage, license and download formats. Flags: �
 - **[Live Environment Streams](https://github.com/william-ricchiuti/Live-Environment-Streams)** - 6,903 public road-authority live camera streams as GeoJSON, with coordinates, HLS/MJPEG playback notes, and a licence review per source.\
   **Coverage:** United States, Indonesia, Thailand, Norway, Taiwan, Germany · **License:** CC BY 4.0 · **Formats:** GeoJSON, JSON
 
+- **[OPDI - Open Performance Data Initiative](https://www.opdi.aero/content/data/access)** ([GitHub](https://github.com/euctrl-pru/opdi)) - Daily flight lists and every flight's events with positions, from off-block to in-block: taxiing, runway use, take-off, climb and descent, level-offs, FIR crossings, holdings, point merge, go-arounds and landing. Derived from OpenSky Network ADS-B data.\
+  **Coverage:** Global · **License:** Non-profit research and education (OpenSky Network terms) · **Formats:** Parquet
+
 ## Points of interest & culture
 
 - **[Bible Places](https://github.com/christianpure/bible-data/tree/main/bible-places)** - The 1,246 places named in the Bible with coordinates, location certainty, names in 11 languages and links to Pleiades and Wikidata.\
