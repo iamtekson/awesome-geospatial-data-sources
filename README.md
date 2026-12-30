@@ -201,6 +201,9 @@ Each entry lists its geographic coverage, license and download formats. Flags: �
 - **[Bible Places](https://github.com/christianpure/bible-data/tree/main/bible-places)** - The 1,246 places named in the Bible with coordinates, location certainty, names in 11 languages and links to Pleiades and Wikidata.\
   **Coverage:** Middle East and Mediterranean · **License:** CC BY 4.0 · **Formats:** CSV, GeoJSON
 
+- **[Castles of the World](https://thecastlemap.com/data/)** ([Zenodo](https://doi.org/10.5281/zenodo.21322359)) - 9,911 castles, fortresses, palaces and ruins in 164 countries, each with its Wikidata ID, coordinates, category, founding year where documented, a Wikimedia Commons photograph with its credit and licence, and a fame rank from Wikipedia coverage and readership.\
+  **Coverage:** Global · **License:** CC0 1.0 · **Formats:** CSV, GeoJSON, MCP
+
 - **[China 5A Scenic Areas](https://github.com/tuansuwu/china-5a-scenic-areas)** - All 373 National 5A Scenic Areas with Chinese and English names, pinyin, province, city and WGS 84 coordinates, noting whether each point came from Wikipedia, OpenStreetMap, Wikidata or manual approximation.\
   **Coverage:** China · **License:** CC BY-SA 4.0 · **Formats:** CSV, JSON
 
