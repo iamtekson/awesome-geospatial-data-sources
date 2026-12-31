@@ -201,6 +201,9 @@ Each entry lists its geographic coverage, license and download formats. Flags: �
 
 ## Points of interest & culture
 
+- **[Atlas Anatolia Archaeological Sites](https://atlasanatolia.com/open-data)** ([Zenodo](https://doi.org/10.5281/zenodo.25714916)) - 310 excavated archaeological sites across 67 countries (including 73 in Türkiye and 194 UNESCO sites) with WGS84 coordinates, integer BCE/CE chronological spans, Pleiades Gazetteer links, and 1,570 rated evidence claims. Free CORS API, Frictionless `datapackage.json`, and read-only MCP endpoint.\
+  **Coverage:** Global · **License:** CC BY-SA 4.0 · **Formats:** CSV, GeoJSON, MCP
+
 - **[Bible Places](https://github.com/christianpure/bible-data/tree/main/bible-places)** - The 1,246 places named in the Bible with coordinates, location certainty, names in 11 languages and links to Pleiades and Wikidata.\
   **Coverage:** Middle East and Mediterranean · **License:** CC BY 4.0 · **Formats:** CSV, GeoJSON
 
