@@ -251,6 +251,9 @@ Each entry lists its geographic coverage, license and download formats. Flags: �
 - **[Mapbase](https://mapbase.dev/)** - Location registry API with official locations, custom zones, hierarchy and geometry, plus a TypeScript SDK.\
   **Coverage:** Unknown · **License:** Unknown · **Formats:** API
 
+- **[MileArc](https://flightmilecalculator.com/api/)** ([GitHub](https://github.com/victorjones2027/flight-miles-geodesic)) - Free no-key REST API and remote MCP server returning airport coordinates, nearest-airport lookup, WGS-84 Vincenty great-circle distance, block time proxy, CO2 estimates, and EU261/UK261 bands for 4,080+ scheduled airports, plus a 72-route MIT benchmark CSV.\
+  **Coverage:** Global · **License:** MIT / Public Domain (OurAirports) · **Formats:** API, CSV, JSON, MCP
+
 - **[No Stairs Please](https://nostairsplease.com)** ([MCP](https://nostairsplease.com/mcp)) - Live-music venue directory and remote MCP server covering small stages in all 50 US states, with coordinates, capacity, booking contacts and stage accessibility.\
   **Coverage:** United States · **License:** Unknown · **Formats:** MCP
 
