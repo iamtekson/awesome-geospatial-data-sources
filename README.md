@@ -190,6 +190,9 @@ Each entry lists its geographic coverage, license and download formats. Flags: �
 - **[Flock Locations](https://flocklocations.com/data)** - Community-sourced locations of Flock Safety automated license plate reader (ALPR) cameras.\
   **Coverage:** United States · **License:** CC BY 4.0 · **Formats:** CSV, GeoJSON
 
+- **[Flyprint Sky](https://github.com/billpwchan/flyprint/tree/main/sky)** - Airline flights heard worldwide each day since February 2023: takeoff and landing times, airports, aircraft, and a pointer to each flight's path in adsb.lol's archive, which a Python script saves as a line with altitude and time.\
+  **Coverage:** Global · **License:** ODbL 1.0 · **Formats:** JSON, GeoJSON, KML, CSV
+
 - **[Landfill Near Me](https://landfill-near-me.com/data/)** ([GitHub](https://github.com/vladbondarenko97/us-landfill-transfer-station-data)) 💲 - Locations of US landfills, transfer stations, recycling centers and household hazardous waste drop-offs, with the source of each record; the Missouri file is free, the national file is paid.\
   **Coverage:** United States · **License:** ODbL 1.0 (free files) · **Formats:** CSV, GeoJSON
 
